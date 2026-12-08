@@ -26,8 +26,7 @@ andon/
 ├── assets/
 │   └── logo/       ロゴの SVG（design.md の Logo 節の値で作ったもの）
 ├── docs/
-│   ├── prd/        機能ごとの要件・設計書（構造は prd/README.md）
-│   └── adr/        戻すのが難しい判断（構造は adr/README.md）
+│   └── prd/        機能ごとの要件・設計書（構造は prd/README.md）
 └── design.md       視覚の正本（いまは Logo だけが決まっている）
 ```
 
@@ -58,7 +57,7 @@ bun run check                             # api の型検査
 
 ## Skills
 
-- 機能の要件を決めるときは `prd` skill、戻すのが難しい判断は `document` skill の ADR 形式で docs/adr/ に残す
+- 機能の要件を決めるときは `prd` skill を使う。判断の理由は PR 本文と commit message に残す
 - 学び・ハマりどころ・過去の失敗は `.agents/skills/<topic>/` を参照
 
 ### 外部 skill
