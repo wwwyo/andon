@@ -57,7 +57,7 @@ bun run check                             # api の型検査
 
 ## Skills
 
-- 機能の要件を決めるときは `prd` skill を使う。判断の理由は PR 本文と commit message に残す
+- 機能の要件を決めるときは `document` skill の PRD ガイドラインを使う。判断の理由は PR 本文と commit message に残す
 - 学び・ハマりどころ・過去の失敗は `.agents/skills/<topic>/` を参照
 
 ### 外部 skill
