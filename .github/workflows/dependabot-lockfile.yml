@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           ref: ${{ github.event.pull_request.head.ref }}
-      - uses: jdx/mise-action@v5.3.0
+      - uses: jdx/mise-action@v5.4.0
         with:
           install_args: bun node
       # PR の manifest 由来の lifecycle script は実行しない
