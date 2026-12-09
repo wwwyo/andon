@@ -1,9 +1,10 @@
 name: dependabot-lockfile
 # security update など、dependabot が workspace 配下の package.json だけを更新して
 # root の bun.lock を追従させない PR を自動修復する。dependabot 起動の pull_request
-# workflow は token が read-only になるため、pull_request_target で動かす。
+# workflow の token は既定で read-only だが、permissions で contents: write に上げられる。
+# pull_request_target は公開 repo では GitHub が既定で止める（2026-12-02 から startup_failure）。
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize]
 permissions:
   contents: write
