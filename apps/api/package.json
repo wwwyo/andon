@@ -9,12 +9,12 @@
     "check": "cf workers types && tsc --noEmit"
   },
   "dependencies": {
-    "hono": "5.0.0"
+    "hono": "5.0.3"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "2.0.0-rc.10",
-    "cf": "1.0.0-rc.9",
+    "@cloudflare/vite-plugin": "2.0.3",
+    "cf": "1.1.0",
     "typescript": "7.0.2",
-    "vite": "8.4.1"
+    "vite": "8.4.3"
   }
 }
